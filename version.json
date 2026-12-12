@@ -1,0 +1,8 @@
+{
+ "versionCode": 2,
+ "versionName": "1.0.2",
+ "apk": "SaifulsFinance-1.0.2.apk",
+ "sha256": "94e70ae9d64b29f394c56420c70a10ecbdd33b14e57860c177db91467b5001b9",
+ "notes": "Do not fail the build when artifact storage is full",
+ "date": "2026-12-12"
+}
