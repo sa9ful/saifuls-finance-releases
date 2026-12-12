@@ -4,5 +4,11 @@
  "apk": "SaifulsFinance-1.0.2.apk",
  "sha256": "94e70ae9d64b29f394c56420c70a10ecbdd33b14e57860c177db91467b5001b9",
  "notes": "Do not fail the build when artifact storage is full",
- "date": "2026-12-12"
+ "date": "2026-12-12",
+ "desktop": {
+  "build": 2,
+  "version": "1.0.2",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.2/SaifulsFinance-Setup-1.0.2.exe",
+  "date": "2026-12-12"
+ }
 }
