@@ -6,9 +6,9 @@
  "notes": "1.0.4: fix native plugins (back button, save, print, update), compact home, update button + 4-hour popup, one colour per screen, useful side",
  "date": "2026-12-12",
  "desktop": {
-  "build": 3,
-  "version": "1.0.3",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.3/SaifulsFinance-Setup-1.0.3.exe",
+  "build": 4,
+  "version": "1.0.4",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.4/SaifulsFinance-Setup-1.0.4.exe",
   "date": "2026-12-12"
  }
 }
