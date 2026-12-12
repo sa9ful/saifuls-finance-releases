@@ -6,9 +6,9 @@
  "notes": "App 1.0.3: sample colours (green home, rose bars), solid icons, Kalpurush + Calibri/Carlito fonts, living sky with birds, rotating Qur'an ve",
  "date": "2026-12-12",
  "desktop": {
-  "build": 2,
-  "version": "1.0.2",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.2/SaifulsFinance-Setup-1.0.2.exe",
+  "build": 3,
+  "version": "1.0.3",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.3/SaifulsFinance-Setup-1.0.3.exe",
   "date": "2026-12-12"
  }
 }
