@@ -1,9 +1,9 @@
 {
- "versionCode": 3,
- "versionName": "1.0.3",
- "apk": "SaifulsFinance-1.0.3.apk",
- "sha256": "32f23160c25a5530337e44f465ec012e9c23a07a7313eb84dec35dca4babc9ed",
- "notes": "App 1.0.3: sample colours (green home, rose bars), solid icons, Kalpurush + Calibri/Carlito fonts, living sky with birds, rotating Qur'an ve",
+ "versionCode": 4,
+ "versionName": "1.0.4",
+ "apk": "SaifulsFinance-1.0.4.apk",
+ "sha256": "e8294cceab53163e064e869becb37b1e85e7090c4b3d553fb82a3fcbde730af7",
+ "notes": "1.0.4: fix native plugins (back button, save, print, update), compact home, update button + 4-hour popup, one colour per screen, useful side",
  "date": "2026-12-12",
  "desktop": {
   "build": 3,
