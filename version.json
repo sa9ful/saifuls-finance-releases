@@ -6,9 +6,9 @@
  "notes": "1.0.6: centre + button no longer cut off on Inbox, Settings and inner pages",
  "date": "2026-12-13",
  "desktop": {
-  "build": 5,
-  "version": "1.0.5",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.5/SaifulsFinance-Setup-1.0.5.exe",
+  "build": 6,
+  "version": "1.0.6",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.6/SaifulsFinance-Setup-1.0.6.exe",
   "date": "2026-12-13"
  }
 }
