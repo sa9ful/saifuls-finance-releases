@@ -1,9 +1,9 @@
 {
- "versionCode": 11,
- "versionName": "1.0.11",
- "apk": "SaifulsFinance-1.0.11.apk",
- "sha256": "8bf1e9b07fcbd24152688f9faa4c7bb0258e9be264d85d5684162a2680ba7500",
- "notes": "Receipt OCR via Play Services (small APK)",
+ "versionCode": 12,
+ "versionName": "1.0.12",
+ "apk": "SaifulsFinance-1.0.12.apk",
+ "sha256": "a678fb4ecd29c4839796e7115639a3c5e35281c0d8699400cb80691593af8d81",
+ "notes": "PDF: white page (no coloured frame); app always opens on the dashboard",
  "date": "2026-12-13",
  "desktop": {
   "build": 9,
