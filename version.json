@@ -1,9 +1,9 @@
 {
- "versionCode": 7,
- "versionName": "1.0.7",
- "apk": "SaifulsFinance-1.0.7.apk",
- "sha256": "9d2eb164895dab872b1e082ac0d9e95dc0e93cfb2281ce62e8893549b1d65fa6",
- "notes": "1.1: recycle bin, 9pm/bill reminders, quick entries, amount calculator, auto night dark, sync badge, year lock, streak",
+ "versionCode": 8,
+ "versionName": "1.0.8",
+ "apk": "SaifulsFinance-1.0.8.apk",
+ "sha256": "7d084b2675ff12222a15bbaac3f3b73f1c0bba740e7a513a3ffd8090a060efee",
+ "notes": "View-only accounts: owner creates/removes family logins in the app; read-only mode; new Firestore rules",
  "date": "2026-12-13",
  "desktop": {
   "build": 7,
