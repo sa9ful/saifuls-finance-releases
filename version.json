@@ -6,9 +6,9 @@
  "notes": "View-only accounts: owner creates/removes family logins in the app; read-only mode; new Firestore rules",
  "date": "2026-12-13",
  "desktop": {
-  "build": 8,
-  "version": "1.0.8",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.8/SaifulsFinance-Setup-1.0.8.exe",
+  "build": 9,
+  "version": "1.0.9",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.9/SaifulsFinance-Setup-1.0.9.exe",
   "date": "2026-12-13"
  }
 }
