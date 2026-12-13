@@ -6,9 +6,9 @@
  "notes": "Project accounts: separate project ledgers, project users with ID/password, editor/viewer roles, hand-overs and who-holds-what, append-only",
  "date": "2026-12-13",
  "desktop": {
-  "build": 10,
-  "version": "1.0.10",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.10/SaifulsFinance-Setup-1.0.10.exe",
+  "build": 11,
+  "version": "1.0.11",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.11/SaifulsFinance-Setup-1.0.11.exe",
   "date": "2026-12-13"
  }
 }
