@@ -1,10 +1,10 @@
 {
- "versionCode": 4,
- "versionName": "1.0.4",
- "apk": "SaifulsFinance-1.0.4.apk",
- "sha256": "e8294cceab53163e064e869becb37b1e85e7090c4b3d553fb82a3fcbde730af7",
- "notes": "1.0.4: fix native plugins (back button, save, print, update), compact home, update button + 4-hour popup, one colour per screen, useful side",
- "date": "2026-12-12",
+ "versionCode": 5,
+ "versionName": "1.0.5",
+ "apk": "SaifulsFinance-1.0.5.apk",
+ "sha256": "9a1338fa12ac932b38ff7e498798cfc61e1b1c0a478090101c2e7bcbad3745b9",
+ "notes": "1.0.5: new logo everywhere (app icon, splash, login, menu, website), bKash-style Inbox (transactions + notifications) in the bottom bar, Ban",
+ "date": "2026-12-13",
  "desktop": {
   "build": 4,
   "version": "1.0.4",
