@@ -6,9 +6,9 @@
  "notes": "PDF: white page (no coloured frame); app always opens on the dashboard",
  "date": "2026-12-13",
  "desktop": {
-  "build": 9,
-  "version": "1.0.9",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.9/SaifulsFinance-Setup-1.0.9.exe",
+  "build": 10,
+  "version": "1.0.10",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.10/SaifulsFinance-Setup-1.0.10.exe",
   "date": "2026-12-13"
  }
 }
