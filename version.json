@@ -1,9 +1,9 @@
 {
- "versionCode": 8,
- "versionName": "1.0.8",
- "apk": "SaifulsFinance-1.0.8.apk",
- "sha256": "7d084b2675ff12222a15bbaac3f3b73f1c0bba740e7a513a3ffd8090a060efee",
- "notes": "View-only accounts: owner creates/removes family logins in the app; read-only mode; new Firestore rules",
+ "versionCode": 10,
+ "versionName": "1.0.10",
+ "apk": "SaifulsFinance-1.0.10.apk",
+ "sha256": "478ac45a03c98c6f7e29293eff32ac3dd02eb9cae79ddffd21f724bb1971386b",
+ "notes": "Fix WebView zoom call",
  "date": "2026-12-13",
  "desktop": {
   "build": 9,

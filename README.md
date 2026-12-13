@@ -1,4 +1,4 @@
 # Saifuls Finance — ডাউনলোড
 
-- Android: [SaifulsFinance-latest.apk](SaifulsFinance-latest.apk) (v1.0.8)
+- Android: [SaifulsFinance-latest.apk](SaifulsFinance-latest.apk) (v1.0.10)
 - Windows: [Releases](../../releases/latest)
