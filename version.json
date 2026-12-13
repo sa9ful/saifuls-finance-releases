@@ -1,9 +1,9 @@
 {
- "versionCode": 12,
- "versionName": "1.0.12",
- "apk": "SaifulsFinance-1.0.12.apk",
- "sha256": "a678fb4ecd29c4839796e7115639a3c5e35281c0d8699400cb80691593af8d81",
- "notes": "PDF: white page (no coloured frame); app always opens on the dashboard",
+ "versionCode": 13,
+ "versionName": "1.0.13",
+ "apk": "SaifulsFinance-1.0.13.apk",
+ "sha256": "f8881227cdb0ce189ae25ae34c7ab8f662162162b075a11883810de4e78f8a35",
+ "notes": "Project accounts: separate project ledgers, project users with ID/password, editor/viewer roles, hand-overs and who-holds-what, append-only",
  "date": "2026-12-13",
  "desktop": {
   "build": 10,
