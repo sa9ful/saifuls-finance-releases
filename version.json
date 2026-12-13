@@ -1,9 +1,9 @@
 {
- "versionCode": 5,
- "versionName": "1.0.5",
- "apk": "SaifulsFinance-1.0.5.apk",
- "sha256": "9a1338fa12ac932b38ff7e498798cfc61e1b1c0a478090101c2e7bcbad3745b9",
- "notes": "1.0.5: new logo everywhere (app icon, splash, login, menu, website), bKash-style Inbox (transactions + notifications) in the bottom bar, Ban",
+ "versionCode": 6,
+ "versionName": "1.0.6",
+ "apk": "SaifulsFinance-1.0.6.apk",
+ "sha256": "a699d3033df82c907fa4e8889eee189ceb7b791469fb443e8ab2f160291b39db",
+ "notes": "1.0.6: centre + button no longer cut off on Inbox, Settings and inner pages",
  "date": "2026-12-13",
  "desktop": {
   "build": 5,
