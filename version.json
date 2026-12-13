@@ -6,9 +6,9 @@
  "notes": "1.0.5: new logo everywhere (app icon, splash, login, menu, website), bKash-style Inbox (transactions + notifications) in the bottom bar, Ban",
  "date": "2026-12-13",
  "desktop": {
-  "build": 4,
-  "version": "1.0.4",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.4/SaifulsFinance-Setup-1.0.4.exe",
-  "date": "2026-12-12"
+  "build": 5,
+  "version": "1.0.5",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.5/SaifulsFinance-Setup-1.0.5.exe",
+  "date": "2026-12-13"
  }
 }
