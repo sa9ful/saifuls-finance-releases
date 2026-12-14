@@ -6,9 +6,9 @@
  "notes": "Print/PDF: every page prints through a clean white sheet (no blank pages); white paper margins on Android and Windows; fix html getting the",
  "date": "2026-12-14",
  "desktop": {
-  "build": 11,
-  "version": "1.0.11",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.11/SaifulsFinance-Setup-1.0.11.exe",
-  "date": "2026-12-13"
+  "build": 12,
+  "version": "1.0.12",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.12/SaifulsFinance-Setup-1.0.12.exe",
+  "date": "2026-12-14"
  }
 }
