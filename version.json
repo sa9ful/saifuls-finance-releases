@@ -1,9 +1,9 @@
 {
- "versionCode": 16,
- "versionName": "1.0.16",
- "apk": "SaifulsFinance-1.0.16.apk",
- "sha256": "d7ad551e88e28449ed9a0b2a81512222ae2cb1a6dbcfcee6c74db32b7679eed3",
- "notes": "Project file hub; paid/unpaid sheets (people, payments, status, reminders, PDF/Excel, project income link, audit); Android PDFs made inside",
+ "versionCode": 17,
+ "versionName": "1.0.17",
+ "apk": "SaifulsFinance-1.0.17.apk",
+ "sha256": "afcbe1c689ed1f4bd2df7228de7ba17098102ae7e81f5f37a4261ec726bc066b",
+ "notes": "Sharper in-app PDFs (≈240 dpi); save files to the phone: Download folder, choose a place, open, share",
  "date": "2026-12-14",
  "desktop": {
   "build": 14,
