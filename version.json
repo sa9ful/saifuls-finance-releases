@@ -6,9 +6,9 @@
  "notes": "Android print: print the report from a separate hidden page (fixes blank PDF)",
  "date": "2026-12-14",
  "desktop": {
-  "build": 12,
-  "version": "1.0.12",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.12/SaifulsFinance-Setup-1.0.12.exe",
+  "build": 13,
+  "version": "1.0.13",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.13/SaifulsFinance-Setup-1.0.13.exe",
   "date": "2026-12-14"
  }
 }
