@@ -6,9 +6,9 @@
  "notes": "Project file hub; paid/unpaid sheets (people, payments, status, reminders, PDF/Excel, project income link, audit); Android PDFs made inside",
  "date": "2026-12-14",
  "desktop": {
-  "build": 13,
-  "version": "1.0.13",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.13/SaifulsFinance-Setup-1.0.13.exe",
+  "build": 14,
+  "version": "1.0.14",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.14/SaifulsFinance-Setup-1.0.14.exe",
   "date": "2026-12-14"
  }
 }
