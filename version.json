@@ -1,9 +1,9 @@
 {
- "versionCode": 15,
- "versionName": "1.0.15",
- "apk": "SaifulsFinance-1.0.15.apk",
- "sha256": "cddc09f3233290aea7f6a5f0f097fc8932f2b27bbd20b453ec4999704e01af8f",
- "notes": "Android print: print the report from a separate hidden page (fixes blank PDF)",
+ "versionCode": 16,
+ "versionName": "1.0.16",
+ "apk": "SaifulsFinance-1.0.16.apk",
+ "sha256": "d7ad551e88e28449ed9a0b2a81512222ae2cb1a6dbcfcee6c74db32b7679eed3",
+ "notes": "Project file hub; paid/unpaid sheets (people, payments, status, reminders, PDF/Excel, project income link, audit); Android PDFs made inside",
  "date": "2026-12-14",
  "desktop": {
   "build": 13,
