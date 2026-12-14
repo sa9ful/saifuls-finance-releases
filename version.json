@@ -6,9 +6,9 @@
  "notes": "Sharper in-app PDFs (≈240 dpi); save files to the phone: Download folder, choose a place, open, share",
  "date": "2026-12-14",
  "desktop": {
-  "build": 14,
-  "version": "1.0.14",
-  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.14/SaifulsFinance-Setup-1.0.14.exe",
+  "build": 15,
+  "version": "1.0.15",
+  "url": "https://github.com/sa9ful/saifuls-finance-releases/releases/download/desktop-v1.0.15/SaifulsFinance-Setup-1.0.15.exe",
   "date": "2026-12-14"
  }
 }
