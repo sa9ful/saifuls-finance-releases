@@ -1,9 +1,9 @@
 {
- "versionCode": 14,
- "versionName": "1.0.14",
- "apk": "SaifulsFinance-1.0.14.apk",
- "sha256": "9c78522019018a3340663ba2da5fd71375626411ba304ce00684ab1d26253bbb",
- "notes": "Print/PDF: every page prints through a clean white sheet (no blank pages); white paper margins on Android and Windows; fix html getting the",
+ "versionCode": 15,
+ "versionName": "1.0.15",
+ "apk": "SaifulsFinance-1.0.15.apk",
+ "sha256": "cddc09f3233290aea7f6a5f0f097fc8932f2b27bbd20b453ec4999704e01af8f",
+ "notes": "Android print: print the report from a separate hidden page (fixes blank PDF)",
  "date": "2026-12-14",
  "desktop": {
   "build": 12,
